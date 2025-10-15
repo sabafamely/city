@@ -1,0 +1,9 @@
+header {
+    padding: map-get($spacing, large-padding);
+    background-color: map-get($theme-colors, secondray);
+h1 {
+    text-align: center;
+    color: map-get($theme-colors, text-white);
+}
+}
+

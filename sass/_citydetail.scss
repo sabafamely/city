@@ -1,0 +1,7 @@
+section#citydetail {
+    padding: map-get($spacing, medium-padding);
+     background-color: lighten(map-get($theme-colors, secondray),35%);
+p#citydesc{
+margin-top: 5px;
+}
+}

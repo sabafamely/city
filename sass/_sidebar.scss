@@ -1,0 +1,9 @@
+aside{
+    padding: map-get($spacing,medium-padding);
+    background-color: lighten(map-get($theme-colors,secondray),25%);
+    a{
+        display: block;
+    color: map-get($theme-colors,text-dark );
+
+    }
+}

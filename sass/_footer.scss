@@ -1,0 +1,11 @@
+footer {
+    padding: map-get($spacing, large-padding);
+    background-color: lighten(map-get($theme-colors, secondray), 10%);
+
+    h5 {
+
+        color: map-get($theme-colors, text-white);
+        text-align: center;
+
+    }
+}

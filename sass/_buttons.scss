@@ -1,0 +1,6 @@
+.btn-primary{
+    background-color:map-get($theme-colors, primry)!important;
+    &:hover{
+        background-color: lighten(map-get($theme-colors, primry),15%)!important;
+    }
+}
